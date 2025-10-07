@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "SteamClouds",
+  "common_name": "SteamClouds",
+  "description": "SteamClouds Plugin!",
+  "version": "1.0",
+  "isEnabled": true,
+  "include": [
+    "public"
+  ]
+}
